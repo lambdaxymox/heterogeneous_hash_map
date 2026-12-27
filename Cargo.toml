@@ -1,7 +1,7 @@
 [package]
 name = "heterogeneous_hash_map"
 version = "1.6.0"
-rust-version = "1.100.0"
+rust-version = "1.101.0"
 edition = "2024"
 authors = ["LambdaXymox <lambda.xymox@gmail.com>"]
 description = "A cache-friendly hash map for working with heterogeneously typed data with limited reflection capabilities."
@@ -31,11 +31,11 @@ nightly = ["opaque/nightly"]
 [dependencies]
 
 [dependencies.opaque]
-version = "2.0.0"
+version = "2.1.0"
 git = "https://github.com/lambdaxymox/opaque"
 
 [dependencies.hashbrown]
-version = "0.17.1"
+version = "0.17.2"
 
 [dev-dependencies]
 
