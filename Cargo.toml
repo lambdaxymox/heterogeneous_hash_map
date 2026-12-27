@@ -1,6 +1,6 @@
 [package]
 name = "heterogeneous_hash_map"
-version = "1.6.0"
+version = "1.7.0"
 rust-version = "1.101.0"
 edition = "2024"
 authors = ["LambdaXymox <lambda.xymox@gmail.com>"]
